@@ -1,0 +1,80 @@
+*{box-sizing:border-box}
+body{
+ margin:0;background:#091426;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:25px 7%;background:#101f36;
+ display:flex;justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:25px;font-weight:bold;color:#61d7ff}
+nav{display:flex;gap:10px;flex-wrap:wrap}
+button{
+ background:#168bc0;color:white;border:0;
+ padding:12px 17px;border-radius:10px;
+ cursor:pointer;font-weight:bold;
+}
+button:hover{background:#22addc}
+main{max-width:1100px;margin:auto;padding:25px}
+.page{display:none}
+.page.active{display:block}
+h2{color:#6bd8ff;margin-top:0}
+.cards{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:16px;margin:20px 0;
+}
+.card{
+ background:#162943;padding:23px;
+ border-radius:17px;border:1px solid #294666;
+ margin-bottom:16px;
+ transition:border-color 0.2s, box-shadow 0.2s;
+}
+.card.alert-danger{
+ border:2px solid #ff4d4d;
+ box-shadow:0 0 25px rgba(255,77,77,0.7);
+}
+.number{font-size:30px;color:#69d9ff;font-weight:bold;margin:8px 0}
+input,select{
+ padding:12px;border-radius:9px;border:0;
+ margin:8px 0 14px;max-width:100%;
+ background:#0f1f36;color:white;border:1px solid #35587c;
+}
+.video-wrap{
+ position:relative;max-width:500px;width:100%;
+}
+video{
+ width:100%;border-radius:14px;background:#050b14;
+ display:block;transform:scaleX(-1);
+}
+canvas{width:100%;height:auto;background:#0d1a2e;border-radius:12px;display:block;margin-top:10px}
+.result{
+ margin-top:15px;padding:15px;
+ background:#203a54;border-radius:10px;
+ line-height:1.6;
+}
+.badge{
+ display:inline-block;padding:4px 10px;border-radius:20px;
+ font-size:13px;font-weight:bold;margin-left:8px;
+}
+.safe{background:#1b6e4a;color:#a8ffcf}
+.warn{background:#8a6d1c;color:#ffe699}
+.danger{background:#8a2424;color:#ffb3b3}
+.note{font-size:13px;color:#93a8c1;margin-top:8px}
+.grid-bar{
+ width:100%;height:14px;background:#0d1a2e;border-radius:10px;
+ overflow:hidden;margin-top:10px;
+}
+.grid-fill{
+ height:100%;width:0%;background:#43d4ff;transition:width 0.4s;
+}
+.log-list{
+ margin:10px 0 0;padding-left:18px;font-size:14px;color:#d6e4f2;
+}
+.log-list li{margin-bottom:6px}
+footer{text-align:center;color:#8297b0;padding:30px}
+@media(max-width:600px){
+ .cards{grid-template-columns:1fr}
+ header{align-items:flex-start;gap:15px;flex-direction:column}
+ main{padding:16px}
+}
